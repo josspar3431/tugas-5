@@ -1,0 +1,97 @@
+/* === EXTERNAL CSS (style.css) === */
+
+body {
+    background-color: #d9e7c7;
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    color: #2f3e26;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(47, 62, 38, 0.12);
+}
+
+header {
+    text-align: center;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #d9e7c7;
+    margin-bottom: 24px;
+}
+
+section {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.foto-profil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #7a9a58;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 12px;
+}
+
+.deskripsi {
+    background-color: #f4f8ee;
+    padding: 16px 20px;
+    border-radius: 10px;
+    text-align: justify;
+}
+
+.list-skill {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.list-skill li {
+    background-color: #7a9a58;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.list-sekolah {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.list-sekolah li {
+    background-color: #f4f8ee;
+    margin-bottom: 8px;
+    padding: 10px 14px;
+    border-left: 4px solid #7a9a58;
+    border-radius: 4px;
+}
+
+.btn-instagram {
+    display: inline-block;
+    background-color: #E1306C;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-instagram:hover {
+    background-color: #c12056;
+}
